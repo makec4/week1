@@ -6,3 +6,5 @@ print(a == c)
 print(a != b)
 print(a > b)
 print(a <= c)
+print(b >= a)
+

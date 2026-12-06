@@ -134,8 +134,20 @@ Or dawał True wtedy, kiedy chociaż jeden warunek zostawał spełniony.
 Not zmienia wartość bool-ową na przeciwną (np. not 5 = False-5 normalnie ma wartość)
 
 #task4.1
-muszę dokończyć, bo nie dzxiała na razie idę dalej
+Po uruchomieniu programu number_ckeck.py dostajemy polecenie, aby wpisać liczbę. Gdy to zrobimy, program mówi nam jaką wartość ma liczba-równą zero,
+mniejszą, czy większą.
 
 #task4.2
- 
+Po uruchomieniu programu even_odd.py dostajemy polecenie, żeby wpisać liczbę całkowitą. Po wpisaniu dostajemy odpowiedź, czy jest parzysta, czy nie.
+
+#task4.3
+po uruchmieniu programu login.py program spytał o nazwę i hasło, a gdy wpisaliśmy poprwane oznajmiło, że przyznono dostęp.
+
+#task5.1
+Po uruchomieniu programu counting.py , oraz counting1.py (oby dwa stworzone z pomocą sztucznej intelignecji) oby dwa programy wyliczyły od 1 do 20 i skończyły 
+proces.
+
+#task5.2
+
+
  
