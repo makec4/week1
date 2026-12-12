@@ -148,6 +148,10 @@ Po uruchomieniu programu counting.py , oraz counting1.py (oby dwa stworzone z po
 proces.
 
 #task5.2
+Po uruchomieniu programu password_retry.py program pyta o hasło, z tym, że (niestety nie pokazane) mamy trzy próby.Po
+wpisaniu odpowiedniego hasło wyskakuje napis "welcome user!".
+
+#task5.3
 
 
  
